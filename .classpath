@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-22">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/mysql-connector-j-8.0.32.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/commons-codec-1.18.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/commons-collections4-4.4.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/commons-compress-1.27.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/commons-io-2.18.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/log4j-api-2.24.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/poi-5.4.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/poi-ooxml-5.4.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/poi-ooxml-lite-5.4.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/SparseBitSet-1.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Admin/Desktop/S-Workspace/xmlbeans-5.3.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
